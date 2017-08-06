@@ -1,0 +1,2 @@
+Welcome to the Excellent-Deals wiki!
+Excellence Deals Investment Company seeks to discover Human talents, harness and invest financially and otherwise in the person, thereby adding value people and using their God given talents to grow wealth.
