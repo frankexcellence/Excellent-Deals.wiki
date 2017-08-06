@@ -1,3 +1,1 @@
-Businesses 
-Talent hunt
-Ideas 
+Businesses
